@@ -1,1 +1,1 @@
-1spb.org, [[Licensed](https://github.com/1spb-org/doc-indexer/blob/master/LICENSE)] 2020.
+1spb.org, ([Licensed](https://github.com/1spb-org/doc-indexer/blob/master/LICENSE)) 2020.
